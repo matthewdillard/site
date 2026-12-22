@@ -13,6 +13,7 @@ completed: 2026-12-13
 toc: false
 hollow: false
 tags:
+feature: true
 ---
 {{<figure
 	src="poster.jpg"

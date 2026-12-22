@@ -15,7 +15,8 @@
 
         <h2>Featured projects</h2>
         <div class="article-list project-list">
-            {{ range where (.Site.RegularPages.ByWeight.Reverse | collections.Reverse) "Type" "projects" | }}
+            
+            {{ range where (.Site.RegularPages.ByParam "completed").Reverse "Type" "projects" | }}
                 {{ if .Params.feature }}
                     {{ partial "project-item.html" . }}
                 {{ end}}

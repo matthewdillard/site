@@ -6,7 +6,7 @@ draft: false
 tags:
 organization:
 started: 2025-09-01
-completed:
+completed: 2025-12-13
 weight: 13
 categories:
   - work
